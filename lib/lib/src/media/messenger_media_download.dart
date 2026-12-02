@@ -169,16 +169,20 @@ Future<MessengerMediaDownloadResult> _saveImageToGallery(File file) async {
     return _saveViaFallbackDirectory(file, 'image.jpg');
   }
   try {
-    if (!await Gal.hasAccess()) {
-      await Gal.requestAccess();
+    try {
+      await Gal.putImage(file.path);
+    } on GalException catch (e) {
+      if (e.type != GalExceptionType.accessDenied) {
+        rethrow;
+      }
+      if (!await Gal.requestAccess()) {
+        return const MessengerMediaDownloadResult(
+          success: false,
+          message: 'Photo library access denied',
+        );
+      }
+      await Gal.putImage(file.path);
     }
-    if (!await Gal.hasAccess()) {
-      return const MessengerMediaDownloadResult(
-        success: false,
-        message: 'Photo library access denied',
-      );
-    }
-    await Gal.putImage(file.path);
     return const MessengerMediaDownloadResult(
       success: true,
       message: 'Saved to gallery',

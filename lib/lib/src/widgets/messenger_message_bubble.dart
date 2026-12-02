@@ -16,6 +16,7 @@ import '../models/messenger_message_attachment.dart';
 import '../models/messenger_thread_view_overrides.dart';
 import '../theme/messenger_theme.dart';
 import 'messenger_avatar.dart';
+import 'messenger_host_chrome.dart';
 
 class MessengerMessageBubble extends StatefulWidget {
   const MessengerMessageBubble({
@@ -386,14 +387,21 @@ class _MessengerMessageBubbleState extends State<MessengerMessageBubble> {
     }
     _dismissKeyboardFocus();
 
-    await showModalBottomSheet<void>(
-      context: context,
-      showDragHandle: true,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(18)),
-      ),
-      builder: (sheetContext) => SafeArea(
-        child: Column(
+    final hostBottomObstacle = MessengerHostChrome.bottomObstacleOf(context);
+
+    MessengerHostChrome.setHostModalSheetVisible(context, true);
+    try {
+      await showModalBottomSheet<void>(
+        context: context,
+        showDragHandle: true,
+        shape: const RoundedRectangleBorder(
+          borderRadius: BorderRadius.vertical(top: Radius.circular(18)),
+        ),
+        builder: (sheetContext) => Padding(
+          padding: EdgeInsets.only(bottom: hostBottomObstacle),
+          child: SafeArea(
+            top: false,
+            child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -510,8 +518,14 @@ class _MessengerMessageBubbleState extends State<MessengerMessageBubble> {
             const SizedBox(height: 8),
           ],
         ),
-      ),
-    );
+          ),
+        ),
+      );
+    } finally {
+      if (context.mounted) {
+        MessengerHostChrome.setHostModalSheetVisible(context, false);
+      }
+    }
   }
 
   void _dismissKeyboardFocus() {

@@ -8,6 +8,7 @@ import '../models/messenger_attachment.dart';
 import '../models/messenger_message.dart';
 import '../theme/messenger_theme.dart';
 import '../utils/messenger_composer_attachments.dart';
+import 'messenger_host_chrome.dart';
 import 'messenger_media_send_orchestrator.dart';
 
 class MessengerComposerBar extends StatefulWidget {
@@ -41,6 +42,7 @@ class MessengerComposerBar extends StatefulWidget {
     this.typingStopIdle = const Duration(seconds: 2),
     this.pendingAttachments = const [],
     this.onRemovePendingAttachment,
+    this.onReplacePendingAttachment,
     this.onClearAllPendingAttachments,
     this.replyDraft,
     this.onCancelReplyDraft,
@@ -76,6 +78,8 @@ class MessengerComposerBar extends StatefulWidget {
   final Duration typingStopIdle;
   final List<MessengerPickedMedia> pendingAttachments;
   final ValueChanged<int>? onRemovePendingAttachment;
+  final void Function(int index, MessengerPickedMedia media)?
+      onReplacePendingAttachment;
   final VoidCallback? onClearAllPendingAttachments;
   final MessengerComposerReplyDraft? replyDraft;
   final VoidCallback? onCancelReplyDraft;
@@ -260,15 +264,22 @@ class _MessengerComposerBarState extends State<MessengerComposerBar> {
       return;
     }
 
-    await showModalBottomSheet<void>(
-      context: context,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
-      ),
-      builder: (sheetContext) => SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
-          child: Column(
+    final hostBottomObstacle = MessengerHostChrome.bottomObstacleOf(context);
+
+    MessengerHostChrome.setHostModalSheetVisible(context, true);
+    try {
+      await showModalBottomSheet<void>(
+        context: context,
+        shape: const RoundedRectangleBorder(
+          borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        ),
+        builder: (sheetContext) => Padding(
+          padding: EdgeInsets.only(bottom: hostBottomObstacle),
+          child: SafeArea(
+            top: false,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+              child: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -295,10 +306,16 @@ class _MessengerComposerBarState extends State<MessengerComposerBar> {
                 ),
               ),
             ],
+              ),
+            ),
           ),
         ),
-      ),
-    );
+      );
+    } finally {
+      if (context.mounted) {
+        MessengerHostChrome.setHostModalSheetVisible(context, false);
+      }
+    }
   }
 
   List<MessengerAttachmentOption> _defaultAttachmentOptions(

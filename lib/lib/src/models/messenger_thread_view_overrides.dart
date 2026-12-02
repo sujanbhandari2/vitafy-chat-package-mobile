@@ -276,6 +276,7 @@ class MessengerComposerData {
     this.onTypingStop,
     this.pendingAttachments = const [],
     this.onRemovePendingAttachment,
+    this.onReplacePendingAttachment,
     this.onClearAllPendingAttachments,
     this.replyDraft,
     this.onCancelReplyDraft,
@@ -308,6 +309,8 @@ class MessengerComposerData {
   final Future<void> Function(String conversationId)? onTypingStop;
   final List<MessengerPickedMedia> pendingAttachments;
   final ValueChanged<int>? onRemovePendingAttachment;
+  final void Function(int index, MessengerPickedMedia media)?
+      onReplacePendingAttachment;
   final VoidCallback? onClearAllPendingAttachments;
   final MessengerComposerReplyDraft? replyDraft;
   final VoidCallback? onCancelReplyDraft;

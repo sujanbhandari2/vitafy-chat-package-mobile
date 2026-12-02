@@ -78,6 +78,7 @@ class MessengerChatThread extends StatefulWidget {
     this.onTypingStop,
     this.pendingAttachments = const [],
     this.onRemovePendingAttachment,
+    this.onReplacePendingAttachment,
     this.onClearAllPendingAttachments,
     this.threadLoadingStyle,
     this.threadFetchLoadingMode =
@@ -155,6 +156,8 @@ class MessengerChatThread extends StatefulWidget {
   final Future<void> Function(String conversationId)? onTypingStop;
   final List<MessengerPickedMedia> pendingAttachments;
   final ValueChanged<int>? onRemovePendingAttachment;
+  final void Function(int index, MessengerPickedMedia media)?
+      onReplacePendingAttachment;
   final VoidCallback? onClearAllPendingAttachments;
   final MessengerThreadLoadingStyle? threadLoadingStyle;
 
@@ -623,6 +626,7 @@ class _MessengerChatThreadState extends State<MessengerChatThread> {
       onTypingStop: widget.onTypingStop,
       pendingAttachments: widget.pendingAttachments,
       onRemovePendingAttachment: widget.onRemovePendingAttachment,
+      onReplacePendingAttachment: widget.onReplacePendingAttachment,
       onClearAllPendingAttachments: widget.onClearAllPendingAttachments,
       replyDraft: widget.composerReplyDraft,
       onCancelReplyDraft: widget.onComposerReplyDraftChanged == null
@@ -661,6 +665,7 @@ class _MessengerChatThreadState extends State<MessengerChatThread> {
       onTypingStop: composerData.onTypingStop,
       pendingAttachments: composerData.pendingAttachments,
       onRemovePendingAttachment: composerData.onRemovePendingAttachment,
+      onReplacePendingAttachment: composerData.onReplacePendingAttachment,
       onClearAllPendingAttachments: composerData.onClearAllPendingAttachments,
       replyDraft: composerData.replyDraft,
       onCancelReplyDraft: composerData.onCancelReplyDraft,

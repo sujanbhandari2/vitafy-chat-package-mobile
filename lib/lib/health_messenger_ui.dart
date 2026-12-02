@@ -31,6 +31,7 @@ export 'src/widgets/messenger_default_inline_loading.dart';
 export 'src/widgets/messenger_default_thread_header.dart';
 export 'src/widgets/messenger_thread_associated_people_panel.dart';
 export 'src/widgets/messenger_group_name_text_field.dart';
+export 'src/widgets/messenger_host_chrome.dart';
 export 'src/widgets/messenger_chat_shell.dart';
 export 'src/widgets/messenger_chat_thread.dart';
 export 'src/widgets/messenger_composer_bar.dart';

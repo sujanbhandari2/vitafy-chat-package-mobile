@@ -37,6 +37,7 @@ import 'messenger_suggested_directory_scope.dart';
 import 'messenger_default_inline_loading.dart';
 import 'messenger_media_send_orchestrator.dart';
 import 'messenger_start_new_chat_controller.dart';
+import 'messenger_host_chrome.dart';
 import 'messenger_start_new_chat_picker.dart';
 
 String _messengerRemoteTypingKey(List<MessengerTypingUser> users) {
@@ -174,6 +175,7 @@ class MessengerChatShell extends StatefulWidget {
     this.mediaSenderId,
     this.mediaPicker,
     this.mediaRecorder,
+    this.onPreparePickedMedia,
     this.onMediaSendStart,
     this.onMediaSendProgress,
     this.onMediaSendError,
@@ -192,6 +194,8 @@ class MessengerChatShell extends StatefulWidget {
     this.onMobileThreadClosed,
     this.onThreadVisibilityChanged,
     this.mobileThreadApplyBottomSafeArea = true,
+    this.hostBottomObstacle = 0,
+    this.onHostModalSheetVisibilityChanged,
     this.emptyInboxBuilder,
     this.suggestedPeopleBuilder,
     this.onEditGroupConversation,
@@ -406,6 +410,7 @@ class MessengerChatShell extends StatefulWidget {
   final String? mediaSenderId;
   final MessengerMediaPicker? mediaPicker;
   final MessengerAudioRecorder? mediaRecorder;
+  final MessengerPreparePickedMedia? onPreparePickedMedia;
   final ValueChanged<MessengerChatMessage>? onMediaSendStart;
   final void Function(String pendingMessageId, double progress)?
       onMediaSendProgress;
@@ -462,6 +467,15 @@ class MessengerChatShell extends StatefulWidget {
   /// nav (otherwise the composer sits too high). Defaults to true for
   /// standalone hosts that rely on SafeArea for the home indicator.
   final bool mobileThreadApplyBottomSafeArea;
+
+  /// Bottom inset for host chrome above the navigator (floating tab bar).
+  ///
+  /// Applied on the pushed mobile thread route where [MessengerHostChrome] on
+  /// the inbox shell is not an ancestor of message bubbles.
+  final double hostBottomObstacle;
+
+  /// See [MessengerHostChrome.onHostModalSheetVisibilityChanged].
+  final ValueChanged<bool>? onHostModalSheetVisibilityChanged;
 
   /// Optional full-pane replacement when [conversations] is empty.
   ///
@@ -625,6 +639,19 @@ class _MessengerChatShellState extends State<MessengerChatShell> {
   /// Mobile [build] reports list-pane visibility as hidden; without this flag
   /// that would incorrectly clear thread-visible while the route is open.
   bool _mobileThreadRouteActive = false;
+
+  Widget _wrapHostChrome(Widget child) {
+    if (widget.hostBottomObstacle <= 0 &&
+        widget.onHostModalSheetVisibilityChanged == null) {
+      return child;
+    }
+    return MessengerHostChrome(
+      bottomObstacle: widget.hostBottomObstacle,
+      onHostModalSheetVisibilityChanged:
+          widget.onHostModalSheetVisibilityChanged,
+      child: child,
+    );
+  }
   bool _packageRecording = false;
   String? _recordingConversationId;
   MessengerMediaSendOrchestrator? _cachedMediaOrchestrator;
@@ -872,6 +899,23 @@ class _MessengerChatShellState extends State<MessengerChatShell> {
       } else {
         _pendingMediaByConversation[conversationId] = current;
       }
+    });
+  }
+
+  void _replacePendingMediaAt(
+    String conversationId,
+    int index,
+    MessengerPickedMedia media,
+  ) {
+    setState(() {
+      final current = List<MessengerPickedMedia>.from(
+        _pendingMediaByConversation[conversationId] ?? const [],
+      );
+      if (index < 0 || index >= current.length) {
+        return;
+      }
+      current[index] = media;
+      _pendingMediaByConversation[conversationId] = current;
     });
   }
 
@@ -1209,6 +1253,12 @@ class _MessengerChatShellState extends State<MessengerChatShell> {
               _removePendingMediaAt(pendingMediaKey, index);
               _scheduleMobileThreadRefresh();
             },
+      onReplacePendingAttachment: pendingMediaKey == null
+          ? null
+          : (index, media) {
+              _replacePendingMediaAt(pendingMediaKey, index, media);
+              _scheduleMobileThreadRefresh();
+            },
       onClearAllPendingAttachments: pendingAttachments.isEmpty
           ? null
           : () {
@@ -1328,7 +1378,7 @@ class _MessengerChatShellState extends State<MessengerChatShell> {
           );
           return MessengerTheme(
             data: themeData,
-            child: thread,
+            child: _wrapHostChrome(thread),
           );
         },
       ),
@@ -1621,6 +1671,13 @@ class _MessengerChatShellState extends State<MessengerChatShell> {
     }
     if (!mounted) {
       return;
+    }
+    final prepare = widget.onPreparePickedMedia;
+    if (prepare != null) {
+      picked = await prepare(context, kind, picked);
+      if (picked.isEmpty || !mounted) {
+        return;
+      }
     }
     _appendPendingMedia(pickKey, picked);
     _scheduleMobileThreadRefresh();

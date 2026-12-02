@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:file_selector/file_selector.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/services.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:record/record.dart';
@@ -12,6 +13,13 @@ import '../client/models/chat_message.dart';
 import '../utils/messenger_composer_attachments.dart';
 
 enum MessengerMediaKind { image, voice, video, file, camera }
+
+/// Host hook to crop, filter, or transform picks before they enter the composer queue.
+typedef MessengerPreparePickedMedia = Future<List<MessengerPickedMedia>> Function(
+  BuildContext context,
+  MessengerMediaKind kind,
+  List<MessengerPickedMedia> picked,
+);
 
 class MessengerPickedMedia {
   const MessengerPickedMedia({
