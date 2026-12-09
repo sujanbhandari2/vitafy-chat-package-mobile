@@ -95,8 +95,14 @@ class BackendChatRepositoryImpl implements ChatRepository {
     ChatAuth auth, {
     int? limit,
     int? page,
+    int? pageSize,
   }) async {
-    final payload = await _chatApi.getUsers(auth, limit: limit, page: page);
+    final payload = await _chatApi.getUsers(
+      auth,
+      limit: limit,
+      page: page,
+      pageSize: pageSize,
+    );
     return payload.map(TenantUser.fromJson).toList();
   }
 

@@ -112,8 +112,14 @@ class ChatClient {
     ChatAuth auth, {
     int? limit,
     int? page,
+    int? pageSize,
   }) {
-    return repository.getUsers(auth, limit: limit, page: page);
+    return repository.getUsers(
+      auth,
+      limit: limit,
+      page: page,
+      pageSize: pageSize,
+    );
   }
 
   Future<ChatMessagesPage> getMessages(

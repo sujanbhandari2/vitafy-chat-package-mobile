@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:dio/dio.dart';
 
+import 'chat_api_response_util.dart';
 import 'chat_auth.dart';
 import 'chat_config.dart';
 import 'chat_exceptions.dart';
@@ -119,22 +120,81 @@ class ChatApi {
     });
   }
 
+  /// Lists chat users for the JWT tenant scope.
+  ///
+  /// QA v4 returns a paginated envelope `{ items, page, pageSize, total }`
+  /// inside `success.data`. When [page] is omitted, this method aggregates
+  /// **all** pages (default [pageSize] 100, server max). Pass [page] to fetch
+  /// a single page only.
+  ///
+  /// [limit] is accepted as a deprecated alias for [pageSize].
   Future<List<Map<String, dynamic>>> getUsers(
     ChatAuth auth, {
     int? limit,
     int? page,
+    int? pageSize,
   }) {
     return _guard(() async {
-      final response = await _dio.get(
-        _chatUri('users'),
-        options: _authOptionsChatUser(auth),
-        queryParameters: <String, dynamic>{
-          if (limit != null) 'limit': limit,
-          if (page != null) 'page': page,
-        },
+      final effectivePageSize = chatResolveUsersPageSize(
+        pageSize: pageSize,
+        limit: limit,
       );
-      return _asMapList(_unwrapData(response.data));
+
+      if (page != null) {
+        return _fetchUsersPage(
+          auth,
+          page: page,
+          pageSize: effectivePageSize,
+        );
+      }
+
+      final aggregated = <Map<String, dynamic>>[];
+      var currentPage = 1;
+      // Safety bound: avoid infinite loops if the API misreports total.
+      const maxPages = 200;
+
+      while (currentPage <= maxPages) {
+        final response = await _dio.get(
+          _chatUri('users'),
+          options: _authOptionsChatUser(auth),
+          queryParameters: <String, dynamic>{
+            'page': currentPage,
+            'pageSize': effectivePageSize,
+          },
+        );
+        final unwrapped = _unwrapData(response.data);
+        final items = chatExtractItemList(unwrapped);
+        final meta = chatReadPageMeta(
+          unwrapped,
+          defaultPage: currentPage,
+          defaultPageSize: effectivePageSize,
+        );
+        aggregated.addAll(items);
+
+        if (!chatHasMoreUsersPages(meta: meta, items: items)) {
+          break;
+        }
+        currentPage += 1;
+      }
+
+      return aggregated;
     });
+  }
+
+  Future<List<Map<String, dynamic>>> _fetchUsersPage(
+    ChatAuth auth, {
+    required int page,
+    required int pageSize,
+  }) async {
+    final response = await _dio.get(
+      _chatUri('users'),
+      options: _authOptionsChatUser(auth),
+      queryParameters: <String, dynamic>{
+        'page': page,
+        'pageSize': pageSize,
+      },
+    );
+    return chatExtractItemList(_unwrapData(response.data));
   }
 
   Future<Map<String, dynamic>> getMessagesPage(
@@ -461,16 +521,10 @@ class ChatApi {
     return raw;
   }
 
-  Map<String, dynamic> _asMap(dynamic value) {
-    if (value is Map) {
-      return Map<String, dynamic>.from(value);
-    }
-    throw StateError('Expected JSON object, got ${value.runtimeType}');
-  }
+  Map<String, dynamic> _asMap(dynamic value) => chatAsMap(value);
 
-  List<Map<String, dynamic>> _asMapList(dynamic value) {
-    return (value as List<dynamic>).map((item) => _asMap(item)).toList();
-  }
+  List<Map<String, dynamic>> _asMapList(dynamic value) =>
+      chatExtractItemList(value);
 
   /// Vitafy `POST .../conversations`: each id must be `ChatUser.id` as a digit string
   /// (same as `vitafy-generic-chat-frontend` `createDirectConversation`).

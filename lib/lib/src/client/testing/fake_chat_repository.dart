@@ -148,6 +148,7 @@ class FakeChatRepository implements ChatRepository {
     ChatAuth auth, {
     int? limit,
     int? page,
+    int? pageSize,
   }) async {
     return const [];
   }
