@@ -51,6 +51,7 @@ abstract class ChatRepository {
     ChatAuth auth, {
     int? limit,
     int? page,
+    int? pageSize,
   });
   Future<ChatMessagesPage> getMessages(
     ChatAuth auth,
