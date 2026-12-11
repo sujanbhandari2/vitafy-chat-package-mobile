@@ -358,6 +358,19 @@ class ChatClient {
     );
   }
 
+  /// `POST …/conversations/{conversationId}/messages/{messageId}/transcribe`.
+  Future<ChatMessage> transcribeMessage(
+    ChatAuth auth, {
+    required String conversationId,
+    required String messageId,
+  }) {
+    return repository.transcribeMessage(
+      auth,
+      conversationId: conversationId,
+      messageId: messageId,
+    );
+  }
+
   Future<void> deleteConversation(
     ChatAuth auth, {
     required String conversationId,

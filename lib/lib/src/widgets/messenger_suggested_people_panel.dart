@@ -7,11 +7,13 @@ import '../models/messenger_start_new_chat.dart';
 import '../models/messenger_user.dart';
 import '../models/messenger_user_directory.dart';
 import '../theme/messenger_theme.dart';
-import 'messenger_avatar.dart';
 import 'messenger_group_name_text_field.dart';
 import 'messenger_list_search_chrome.dart';
 import 'messenger_list_search_field.dart';
 import 'messenger_suggested_directory_scope.dart';
+import 'suggested_people/search_field_chrome.dart';
+import 'suggested_people/selected_user_chip.dart';
+import 'suggested_people/suggested_user_row.dart';
 
 /// Self-contained panel that lists tenant users to start a brand new
 /// direct chat with — explicitly **not** a conversations list.
@@ -841,7 +843,7 @@ class _MessengerSuggestedPeoplePanelState
                 separatorBuilder: (_, __) => const SizedBox(width: 8),
                 itemBuilder: (context, index) {
                   final user = selectedUsers[index];
-                  return _SelectedUserChip(
+                  return SuggestedSelectedUserChip(
                     user: user,
                     onRemove: widget.isCreatingGroup
                         ? null
@@ -916,7 +918,7 @@ class _MessengerSuggestedPeoplePanelState
     );
   }
 
-  Widget _buildSearchField(_MessengerSearchFieldChrome chrome) {
+  Widget _buildSearchField(MessengerSearchFieldChrome chrome) {
     return MessengerListSearchField(
       controller: _searchFieldController,
       focusNode: _searchFocusNode,
@@ -941,12 +943,12 @@ class _MessengerSuggestedPeoplePanelState
       widget.onSearchQueryChanged != null ||
       _effectiveDirectory?.onSearchQueryDebounced != null;
 
-  _MessengerSearchFieldChrome _resolveSearchChrome(
+  MessengerSearchFieldChrome _resolveSearchChrome(
     BuildContext context,
     MessengerThemeData theme,
   ) {
     final inherited = MessengerListSearchChrome.maybeOf(context);
-    return _MessengerSearchFieldChrome(
+    return MessengerSearchFieldChrome(
       backgroundColor: widget.searchFieldBackgroundColor ??
           inherited?.backgroundColor ??
           const Color(0xFFF3F4F6),
@@ -1019,7 +1021,7 @@ class _MessengerSuggestedPeoplePanelState
                 );
               }
             }
-            return _SuggestedUserRow(
+            return SuggestedUserRow(
               user: user,
               isOpening: !_isGroupSelectionMode && _isOpening(user.id),
               isSelectable: _isGroupSelectionMode,
@@ -1210,222 +1212,5 @@ class _MessengerSuggestedPeoplePanelState
           user.email.toLowerCase().contains(q) ||
           user.id.toLowerCase().contains(q);
     }).toList(growable: false);
-  }
-}
-
-class _MessengerSearchFieldChrome {
-  const _MessengerSearchFieldChrome({
-    required this.backgroundColor,
-    required this.iconColor,
-    required this.hintStyle,
-    required this.borderRadius,
-    this.contentPadding,
-    this.inputTextStyle,
-  });
-
-  final Color backgroundColor;
-  final Color iconColor;
-  final TextStyle hintStyle;
-  final double borderRadius;
-  final EdgeInsetsGeometry? contentPadding;
-  final TextStyle? inputTextStyle;
-}
-
-class _SelectedUserChip extends StatelessWidget {
-  const _SelectedUserChip({
-    required this.user,
-    required this.onRemove,
-  });
-
-  final MessengerUser user;
-  final VoidCallback? onRemove;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = MessengerTheme.of(context);
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(999),
-        border: Border.all(color: theme.border),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 180),
-            child: Text(
-              user.username,
-              overflow: TextOverflow.ellipsis,
-              style: TextStyle(
-                color: theme.bubbleOtherText,
-                fontSize: 12.5,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-          const SizedBox(width: 8),
-          InkWell(
-            onTap: onRemove,
-            borderRadius: BorderRadius.circular(999),
-            child: Padding(
-              padding: const EdgeInsets.all(2),
-              child: Icon(
-                Icons.close_rounded,
-                size: 16,
-                color: onRemove == null ? theme.mutedText : theme.subtleText,
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _SuggestedUserRow extends StatelessWidget {
-  const _SuggestedUserRow({
-    required this.user,
-    required this.isOpening,
-    required this.isSelectable,
-    required this.onTap,
-    this.isSelected = false,
-  });
-
-  final MessengerUser user;
-  final bool isOpening;
-  final bool isSelectable;
-  final bool isSelected;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = MessengerTheme.of(context);
-    final role = user.roleLabel.trim();
-    final email = user.email.trim();
-
-    return InkWell(
-      onTap: isOpening ? null : onTap,
-      borderRadius: BorderRadius.circular(12),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
-        child: Row(
-          children: [
-            MessengerAvatar(
-              label: _initials(user.username),
-              imageUrl: user.avatarUrl,
-              compact: true,
-              size: 36,
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          user.username,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            fontWeight: FontWeight.w700,
-                            fontSize: 14,
-                            color: theme.bubbleOtherText,
-                          ),
-                        ),
-                      ),
-                      if (role.isNotEmpty) ...[
-                        const SizedBox(width: 8),
-                        _SuggestedRoleChip(label: role),
-                      ],
-                    ],
-                  ),
-                  if (email.isNotEmpty) ...[
-                    const SizedBox(height: 2),
-                    Text(
-                      email,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: TextStyle(
-                        color: theme.subtleText,
-                        fontSize: 12,
-                      ),
-                    ),
-                  ],
-                ],
-              ),
-            ),
-            const SizedBox(width: 8),
-            if (isOpening)
-              const SizedBox(
-                width: 18,
-                height: 18,
-                child: CircularProgressIndicator(strokeWidth: 2),
-              )
-            else if (isSelectable)
-              Icon(
-                isSelected
-                    ? Icons.check_circle_rounded
-                    : Icons.circle_outlined,
-                size: 22,
-                color: isSelected ? theme.primary : theme.mutedText,
-              ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  String _initials(String text) {
-    final parts = text
-        .trim()
-        .split(RegExp(r'\s+'))
-        .where((part) => part.isNotEmpty)
-        .toList();
-    if (parts.isEmpty) {
-      return 'CH';
-    }
-    if (parts.length == 1) {
-      final part = parts.first;
-      return part.substring(0, part.length >= 2 ? 2 : 1).toUpperCase();
-    }
-    return '${parts.first[0]}${parts[1][0]}'.toUpperCase();
-  }
-}
-
-class _SuggestedRoleChip extends StatelessWidget {
-  const _SuggestedRoleChip({required this.label});
-
-  final String label;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      alignment: Alignment.center,
-      constraints: const BoxConstraints(minHeight: 20),
-      padding: const EdgeInsets.symmetric(horizontal: 8),
-      decoration: BoxDecoration(
-        color: const Color(0xFFF0F0F0),
-        borderRadius: BorderRadius.circular(999),
-        border: Border.all(
-          color: const Color(0xFFF0F0F0),
-        ),
-      ),
-      child: Text(
-        label,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        textAlign: TextAlign.center,
-        style: TextStyle(
-          color: const Color(0xFF292929),
-          fontSize: 10.5,
-          fontWeight: FontWeight.w700,
-        ),
-      ),
-    );
   }
 }

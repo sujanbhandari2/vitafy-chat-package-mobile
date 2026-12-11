@@ -3125,6 +3125,10 @@ class _ExampleChatPageState extends State<ExampleChatPage> {
           .toList(),
       senderAvatarUrl: _avatarForUser(message.senderId),
       quotedReply: _quotedReplyFromChat(message),
+      transcribedMessage: () {
+        final t = message.transcribedMessage?.trim();
+        return t != null && t.isNotEmpty ? t : null;
+      }(),
     );
   }
 
@@ -4040,6 +4044,19 @@ class _ExampleChatPageState extends State<ExampleChatPage> {
                           messagesScrollController: _messagesScrollController,
                           isSending: _isSending,
                           isRecording: _isRecording,
+                          // Opt-in demo: voice bubbles show “View Transcription”.
+                          enableVoiceTranscription: true,
+                          fetchVoiceTranscription:
+                              (conversationId, messageId) async {
+                            await Future<void>.delayed(
+                              const Duration(milliseconds: 400),
+                            );
+                            return MessengerVoiceTranscriptionResult(
+                              text:
+                                  'Demo transcription for chat $conversationId '
+                                  'message $messageId',
+                            );
+                          },
                           isConversationLoading:
                               _loadingConversationId == _selectedConversationId,
                           loadingConversationId: _loadingConversationId,

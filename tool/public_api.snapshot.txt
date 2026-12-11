@@ -1,0 +1,227 @@
+# public API snapshot — regenerate with: ./tool/public_api_snapshot.sh tool/public_api.snapshot.txt
+# barrels: lib/lib/health_messenger_ui.dart lib/lib/health_messenger_client.dart lib/lib/health_messenger_push.dart lib/lib/health_messenger_client_testing.dart
+lib/lib/src/client/chat_api.dart|class ChatApi {
+lib/lib/src/client/chat_auth.dart|class ChatAuth {
+lib/lib/src/client/chat_client.dart|class ChatClient {
+lib/lib/src/client/chat_config.dart|class ChatServiceConfig {
+lib/lib/src/client/chat_connection_state.dart|enum ChatConnectionState {
+lib/lib/src/client/chat_dio.dart|Dio createChatDio(ChatServiceConfig config) {
+lib/lib/src/client/chat_logger.dart|String redactApiKey(String value) {
+lib/lib/src/client/chat_logger.dart|String redactAuthorizationHeader(String value) {
+lib/lib/src/client/chat_logger.dart|typedef ChatLogger = void Function(
+lib/lib/src/client/chat_repository.dart|abstract class ChatRepository {
+lib/lib/src/client/chat_repository_impl.dart|class BackendChatRepositoryImpl implements ChatRepository {
+lib/lib/src/client/chat_service.dart|class ChatDirectConversationResolution {
+lib/lib/src/client/chat_service.dart|class ChatDirectConversationResolver {
+lib/lib/src/client/chat_service.dart|class ChatService {
+lib/lib/src/client/chat_session.dart|class ChatSession {
+lib/lib/src/client/chat_session.dart|class ChatSessionBootstrapResult {
+lib/lib/src/client/chat_socket_api.dart|Map<String, dynamic> mapChatSocketPayload(
+lib/lib/src/client/chat_socket_api.dart|class ChatSocketApi {
+lib/lib/src/client/events/chat_messages_page.dart|class ChatMessagesPage {
+lib/lib/src/client/events/chat_presence_event.dart|class ChatPresenceEvent {
+lib/lib/src/client/events/chat_socket_event.dart|class ChatSocketEvent {
+lib/lib/src/client/events/chat_socket_event.dart|enum ChatSocketEventType {
+lib/lib/src/client/events/chat_tenant_scope.dart|class ChatTenantScope {
+lib/lib/src/client/events/chat_typing_event.dart|class ChatTypingEvent {
+lib/lib/src/client/events/conversation_created_event.dart|class ConversationCreatedEvent {
+lib/lib/src/client/events/conversation_message_event.dart|class ConversationMessageEvent {
+lib/lib/src/client/events/mark_conversation_read_result.dart|class MarkConversationReadResult {
+lib/lib/src/client/events/message_edited_event.dart|class MessageEditedEvent {
+lib/lib/src/client/events/removed_reaction_event.dart|class RemovedReactionEvent {
+lib/lib/src/client/events/unread_count_updated_event.dart|class UnreadCountUpdatedEvent {
+lib/lib/src/client/events/user_badge_updated_event.dart|class UserBadgeUpdatedEvent {
+lib/lib/src/client/inbox/chat_inbox_controller.dart|class ChatInboxController {
+lib/lib/src/client/inbox/chat_inbox_controller.dart|class ConversationOrderSnapshot {
+lib/lib/src/client/inbox/delivery_status.dart|MessengerDeliveryStatus messengerDeliveryStatusFor(
+lib/lib/src/client/inbox/message_delivery_merge.dart|ChatMessage applyDeliveredReceiptToMessage(
+lib/lib/src/client/inbox/message_delivery_merge.dart|ChatMessage applyReadReceiptToMessage(
+lib/lib/src/client/inbox/message_delivery_merge.dart|ChatMessage mergeMessageDeliveryReadSnapshot(
+lib/lib/src/client/inbox/unread_merger.dart|class UnreadMerger {
+lib/lib/src/client/messenger_host_actions.dart|class MessengerHostActions {
+lib/lib/src/client/models/app_role.dart|AppRole parseRole(String value) {
+lib/lib/src/client/models/app_role.dart|bool parseRoleIgnoresMembershipLabel(String value) {
+lib/lib/src/client/models/app_role.dart|enum AppRole { client, agent, admin }
+lib/lib/src/client/models/app_role.dart|extension AppRoleX on AppRole {
+lib/lib/src/client/models/chat_user_registration_payload.dart|Conversation parseStartConversationResponse(Object? raw) {
+lib/lib/src/client/models/chat_user_registration_payload.dart|class ChatUserRegistrationBody {
+lib/lib/src/client/models/conversation/conversation.dart|class Conversation {
+lib/lib/src/client/models/conversation/conversation_message_status.dart|class ConversationMessageStatus {
+lib/lib/src/client/models/conversation/conversation_participant.dart|class ConversationParticipant {
+lib/lib/src/client/models/conversation/conversation_participant_user.dart|class ConversationParticipantUser {
+lib/lib/src/client/models/conversation/latest_reaction.dart|class LatestReaction {
+lib/lib/src/client/models/message/chat_attachment.dart|class ChatAttachment {
+lib/lib/src/client/models/message/chat_message.dart|class ChatMessage {
+lib/lib/src/client/models/message/chat_message_sender.dart|class ChatMessageSender {
+lib/lib/src/client/models/message/delete_message_result.dart|class DeleteMessageResult {
+lib/lib/src/client/models/message/deleted_message_event.dart|class DeletedMessageEvent {
+lib/lib/src/client/models/message/delivered_receipt.dart|class DeliveredReceipt {
+lib/lib/src/client/models/message/message_reaction.dart|class MessageReaction {
+lib/lib/src/client/models/message/message_type.dart|MessageType parseMessageType(String rawType) {
+lib/lib/src/client/models/message/message_type.dart|enum MessageType {
+lib/lib/src/client/models/message/message_type.dart|extension MessageTypeX on MessageType {
+lib/lib/src/client/models/message/read_receipt.dart|class ReadReceipt {
+lib/lib/src/client/models/message/reply_to_message.dart|class ReplyToMessage {
+lib/lib/src/client/models/tenant_user.dart|class TenantUser {
+lib/lib/src/client/presence/presence_config.dart|class PresenceConfig {
+lib/lib/src/client/presence/presence_controller.dart|class PresenceController {
+lib/lib/src/client/presence/presence_snapshot.dart|class PresenceSnapshot {
+lib/lib/src/client/presence/presence_snapshot.dart|enum LocalPresencePhase {
+lib/lib/src/client/presence/presence_snapshot.dart|enum LocalPresenceStatus {
+lib/lib/src/client/presence/remote_presence_store.dart|class RemotePresenceStore {
+lib/lib/src/client/socket_client.dart|class SocketClient {
+lib/lib/src/client/socket_client.dart|class SocketEvent {
+lib/lib/src/client/socket_client.dart|enum SocketEventType {
+lib/lib/src/client/socket_pretty_logger.dart|class SocketPrettyLogger {
+lib/lib/src/client/socket_pretty_logger.dart|enum SocketLogKind {
+lib/lib/src/client/socket_pretty_logger.dart|enum SocketLogLevel {
+lib/lib/src/client/testing/fake_chat_repository.dart|class FakeChatRepository implements ChatRepository {
+lib/lib/src/media/default_messenger_media_cache.dart|class DefaultMessengerMediaCache implements MessengerMediaCache {
+lib/lib/src/media/messenger_cached_image.dart|class MessengerCachedImage extends StatefulWidget {
+lib/lib/src/media/messenger_document_preview_kind.dart|MessengerDocumentPreviewKind messengerDocumentPreviewKind({
+lib/lib/src/media/messenger_document_preview_kind.dart|MessengerDocumentPreviewKind messengerSniffPreviewKindFromBytes(
+lib/lib/src/media/messenger_document_preview_kind.dart|String messengerMediaDownloadFileName({
+lib/lib/src/media/messenger_document_preview_kind.dart|bool messengerBytesLookLikePdf(List<int> bytes) {
+lib/lib/src/media/messenger_document_preview_kind.dart|bool messengerIsImageMedia({
+lib/lib/src/media/messenger_document_preview_kind.dart|enum MessengerDocumentPreviewKind {
+lib/lib/src/media/messenger_media_cache.dart|abstract class MessengerMediaCache {
+lib/lib/src/media/messenger_media_cache_scope.dart|class MessengerMediaCacheScope extends InheritedWidget {
+lib/lib/src/media/messenger_media_download.dart|Future<MessengerMediaDownloadResult> messengerDownloadMedia({
+lib/lib/src/media/messenger_media_download.dart|class MessengerMediaDownloadResult {
+lib/lib/src/models/messenger_attachment.dart|class MessengerAttachmentOption {
+lib/lib/src/models/messenger_conversation.dart|class MessengerConversation {
+lib/lib/src/models/messenger_conversation.dart|class MessengerConversationLatestReaction {
+lib/lib/src/models/messenger_group_create_request.dart|class MessengerGroupCreateRequest {
+lib/lib/src/models/messenger_group_create_request.dart|enum MessengerGroupNameInputBehavior {
+lib/lib/src/models/messenger_inbox_people.dart|List<MessengerUser> messengerAssociatedPeopleForThread({
+lib/lib/src/models/messenger_inbox_people.dart|List<MessengerUser> messengerAvailablePeopleExcludingConversations({
+lib/lib/src/models/messenger_inbox_people.dart|Set<String> messengerUserIdentityKeys(MessengerUser user) {
+lib/lib/src/models/messenger_inbox_people.dart|bool messengerDirectoryUserMatchesConversation({
+lib/lib/src/models/messenger_inbox_people.dart|class MessengerAvailablePersonData {
+lib/lib/src/models/messenger_message.dart|String messengerMediaPreviewLabel(MessengerMessageType type) {
+lib/lib/src/models/messenger_message.dart|String messengerReplyPreviewSnippet(MessengerChatMessage message) {
+lib/lib/src/models/messenger_message.dart|String messengerTruncatePreview(String raw, [int max = 80]) {
+lib/lib/src/models/messenger_message.dart|class MessengerChatMessage {
+lib/lib/src/models/messenger_message.dart|class MessengerComposerReplyDraft {
+lib/lib/src/models/messenger_message.dart|class MessengerMessageReaction {
+lib/lib/src/models/messenger_message.dart|class MessengerQuotedMessage {
+lib/lib/src/models/messenger_message.dart|enum MessengerDeliveryStatus { none, sent, delivered, seen }
+lib/lib/src/models/messenger_message.dart|enum MessengerMessageType { text, image, voice, video, file }
+lib/lib/src/models/messenger_message_attachment.dart|List<MessengerMessageAttachment> messengerAttachmentsFromChatMessage(
+lib/lib/src/models/messenger_message_attachment.dart|MessengerMessageAttachmentKind messengerAttachmentKindFromMessageType(
+lib/lib/src/models/messenger_message_attachment.dart|MessengerMessageAttachmentKind messengerAttachmentKindFromMimeAndName({
+lib/lib/src/models/messenger_message_attachment.dart|class MessengerMessageAttachment {
+lib/lib/src/models/messenger_message_attachment.dart|enum MessengerMessageAttachmentKind { image, video, voice, file }
+lib/lib/src/models/messenger_search_visibility.dart|enum MessengerSearchVisibility { auto, always, never }
+lib/lib/src/models/messenger_start_new_chat.dart|class MessengerStartNewChatOpenRequest {
+lib/lib/src/models/messenger_start_new_chat.dart|class MessengerUserPickerItemData {
+lib/lib/src/models/messenger_start_new_chat.dart|enum MessengerGroupSelectionListMode {
+lib/lib/src/models/messenger_start_new_chat.dart|enum MessengerStartNewChatMode {
+lib/lib/src/models/messenger_start_new_chat.dart|typedef MessengerStartNewChatPresenter = Future<void> Function(
+lib/lib/src/models/messenger_start_new_chat.dart|typedef MessengerStartNewChatSelectedUsersSectionBuilder = Widget Function(
+lib/lib/src/models/messenger_start_new_chat.dart|typedef MessengerStartNewChatUserItemBuilder = Widget Function(
+lib/lib/src/models/messenger_thread_fetch_loading_mode.dart|enum MessengerThreadFetchLoadingMode {
+lib/lib/src/models/messenger_thread_loading_style.dart|class MessengerThreadLoadingStyle {
+lib/lib/src/models/messenger_thread_view_overrides.dart|MessengerMessageContentKind messengerResolveMessageContentKind(
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerComposerData {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerMessageAvatarData {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerMessageBubbleContext {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerMessageContentBuilders {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerMessageContentData {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerThreadHeaderData {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerThreadOverlayData {
+lib/lib/src/models/messenger_thread_view_overrides.dart|class MessengerThreadViewOverrides {
+lib/lib/src/models/messenger_thread_view_overrides.dart|enum MessengerMessageContentKind {
+lib/lib/src/models/messenger_thread_view_overrides.dart|typedef MessengerComposerBuilder = Widget Function(
+lib/lib/src/models/messenger_thread_view_overrides.dart|typedef MessengerMessageAvatarBuilder = Widget Function(
+lib/lib/src/models/messenger_thread_view_overrides.dart|typedef MessengerMessageBubbleBuilder = Widget Function(
+lib/lib/src/models/messenger_thread_view_overrides.dart|typedef MessengerMessageContentBuilder = Widget Function(
+lib/lib/src/models/messenger_thread_view_overrides.dart|typedef MessengerThreadHeaderBuilder = Widget Function(
+lib/lib/src/models/messenger_thread_view_overrides.dart|typedef MessengerThreadOverlayBuilder = Widget Function(
+lib/lib/src/models/messenger_typing.dart|class MessengerTypingUser {
+lib/lib/src/models/messenger_user.dart|class MessengerUser {
+lib/lib/src/models/messenger_user_directory.dart|class MessengerStartNewChatDirectory {
+lib/lib/src/models/messenger_user_directory.dart|class MessengerSuggestedPeopleDirectory {
+lib/lib/src/models/messenger_voice_transcription.dart|class MessengerVoiceTranscriptionResult {
+lib/lib/src/models/messenger_voice_transcription.dart|typedef MessengerVoiceTranscriptionFetcher = Future<MessengerVoiceTranscriptionResult>
+lib/lib/src/push/messenger_push_bridge.dart|class HealthMessengerPush {
+lib/lib/src/push/push_config.dart|class MessengerPushGate {
+lib/lib/src/push/push_firebase_binding.dart|Future<void> messengerFirebaseBackgroundHandler(RemoteMessage message) async {
+lib/lib/src/push/push_firebase_binding.dart|class MessengerPushFirebaseBinding {
+lib/lib/src/push/push_models.dart|class MessengerPushEvent {
+lib/lib/src/push/push_models.dart|class MessengerPushPayload {
+lib/lib/src/push/push_models.dart|enum MessengerDeliveredAckPreference {
+lib/lib/src/push/push_models.dart|enum MessengerPushEventKind {
+lib/lib/src/push/push_parser.dart|Map<String, dynamic> flattenPushDataMap(Map<String, dynamic> root) {
+lib/lib/src/push/push_parser.dart|MessengerPushPayload? parseMessengerPushPayload(
+lib/lib/src/theme/messenger_theme.dart|Widget wrapMessengerPackageDialogTheme({
+lib/lib/src/theme/messenger_theme.dart|class MessengerTheme extends InheritedWidget {
+lib/lib/src/theme/messenger_theme.dart|class MessengerThemeData {
+lib/lib/src/utils/messenger_composer_attachments.dart|List<MessengerAttachmentSendBatch> buildAttachmentSendBatches(
+lib/lib/src/utils/messenger_composer_attachments.dart|bool pendingAttachmentsOverLimit(List<MessengerPickedMedia> pending) {
+lib/lib/src/utils/messenger_composer_attachments.dart|class MessengerAttachmentSendBatch {
+lib/lib/src/utils/messenger_composer_attachments.dart|class MessengerSendPendingAttachmentsResult {
+lib/lib/src/utils/messenger_composer_attachments.dart|int pendingAttachmentsTotalBytes(List<MessengerPickedMedia> pending) {
+lib/lib/src/utils/messenger_conversation_preview.dart|String messengerConversationPreview(
+lib/lib/src/utils/messenger_conversation_preview.dart|bool messengerReactionIsLatestInboxActivity({
+lib/lib/src/utils/messenger_media_url.dart|Map<String, String> messengerHeadersForMediaUrl(
+lib/lib/src/utils/messenger_media_url.dart|String messengerAbsoluteMediaUrl(
+lib/lib/src/utils/messenger_media_url.dart|String messengerMediaServerOrigin(String apiBaseUrl) {
+lib/lib/src/utils/messenger_media_url.dart|String messengerNormalizeMediaOrigin(String base) {
+lib/lib/src/utils/messenger_media_url.dart|bool messengerMediaSourceIsNetwork(String source) {
+lib/lib/src/utils/messenger_media_url.dart|bool messengerMediaUrlIsSameOrigin(
+lib/lib/src/utils/messenger_thread_header_avatar.dart|String messengerThreadHeaderAvatarLabel(MessengerConversation? conversation) {
+lib/lib/src/utils/messenger_thread_header_avatar.dart|String? messengerThreadHeaderAvatarUrl(MessengerConversation? conversation) {
+lib/lib/src/widgets/message_bubble/messenger_default_message_content.dart|class MessengerDefaultMessageContent extends StatelessWidget {
+lib/lib/src/widgets/message_bubble/messenger_voice_player.dart|class MessengerVoicePlayer extends StatefulWidget {
+lib/lib/src/widgets/messenger_avatar.dart|class MessengerAvatar extends StatelessWidget {
+lib/lib/src/widgets/messenger_chat_shell.dart|class MessengerChatShell extends StatefulWidget {
+lib/lib/src/widgets/messenger_chat_thread.dart|class MessengerChatThread extends StatefulWidget {
+lib/lib/src/widgets/messenger_composer_bar.dart|class MessengerComposerBar extends StatefulWidget {
+lib/lib/src/widgets/messenger_connection_edge_case_view.dart|class MessengerConnectionEdgeCase {
+lib/lib/src/widgets/messenger_connection_edge_case_view.dart|class MessengerConnectionEdgeCaseView extends StatelessWidget {
+lib/lib/src/widgets/messenger_connection_edge_case_view.dart|enum MessengerConnectionEdgeCaseType {
+lib/lib/src/widgets/messenger_connection_edge_case_view.dart|typedef MessengerConnectionEdgeCaseBuilder = Widget Function(
+lib/lib/src/widgets/messenger_conversation_list.dart|class MessengerConversationList extends StatefulWidget {
+lib/lib/src/widgets/messenger_conversation_list.dart|class MessengerConversationListState extends State<MessengerConversationList> {
+lib/lib/src/widgets/messenger_conversation_list_item.dart|String conversationListItemDisplayName(String username) {
+lib/lib/src/widgets/messenger_conversation_list_item.dart|String conversationListItemInitials(String username) {
+lib/lib/src/widgets/messenger_conversation_list_item.dart|String conversationListItemSubtitle({
+lib/lib/src/widgets/messenger_conversation_list_item.dart|class MessengerConversationListItem extends StatelessWidget {
+lib/lib/src/widgets/messenger_conversation_list_item.dart|class MessengerConversationListRoleChip extends StatelessWidget {
+lib/lib/src/widgets/messenger_conversation_list_item.dart|class MessengerUserListItemData {
+lib/lib/src/widgets/messenger_conversation_list_item.dart|class MessengerUserListItemStyle {
+lib/lib/src/widgets/messenger_conversation_tile.dart|class MessengerConversationTile extends StatelessWidget {
+lib/lib/src/widgets/messenger_default_inline_loading.dart|class MessengerDefaultInlineLoading extends StatelessWidget {
+lib/lib/src/widgets/messenger_default_thread_header.dart|class MessengerDefaultThreadHeader extends StatefulWidget {
+lib/lib/src/widgets/messenger_document_preview_dialog.dart|class MessengerDocumentPreviewDialog extends StatefulWidget {
+lib/lib/src/widgets/messenger_document_preview_dialog.dart|void openMessengerDocumentPreview(
+lib/lib/src/widgets/messenger_group_name_text_field.dart|class MessengerGroupNameTextField extends StatelessWidget {
+lib/lib/src/widgets/messenger_host_chrome.dart|class MessengerHostChrome extends InheritedWidget {
+lib/lib/src/widgets/messenger_list_search_chrome.dart|class MessengerListSearchChrome extends InheritedWidget {
+lib/lib/src/widgets/messenger_list_search_field.dart|class MessengerListSearchField extends StatelessWidget {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|MessageType? inferUploadMessageType({
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|abstract class MessengerAudioRecorder {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|abstract class MessengerMediaPicker {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class DefaultMessengerAudioRecorder implements MessengerAudioRecorder {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class DefaultMessengerMediaPicker implements MessengerMediaPicker {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class MessengerAudioRecordingException implements Exception {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class MessengerMediaPickerUnavailableException implements Exception {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class MessengerMediaSendOrchestrator {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class MessengerPickedMedia {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|class MessengerRecordedAudio {
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|enum MessengerMediaKind { image, voice, video, file, camera }
+lib/lib/src/widgets/messenger_media_send_orchestrator.dart|typedef MessengerPreparePickedMedia = Future<List<MessengerPickedMedia>> Function(
+lib/lib/src/widgets/messenger_message_bubble.dart|class MessengerMessageBubble extends StatefulWidget {
+lib/lib/src/widgets/messenger_presence_scope.dart|class MessengerPresenceScope extends StatefulWidget {
+lib/lib/src/widgets/messenger_start_new_chat_controller.dart|class MessengerStartNewChatController {
+lib/lib/src/widgets/messenger_start_new_chat_controller.dart|typedef MessengerStartNewChatOpener = Future<void> Function(
+lib/lib/src/widgets/messenger_start_new_chat_picker.dart|class MessengerStartNewChatPicker extends StatefulWidget {
+lib/lib/src/widgets/messenger_suggested_directory_scope.dart|class MessengerSuggestedDirectoryScope extends InheritedWidget {
+lib/lib/src/widgets/messenger_suggested_people_panel.dart|class MessengerSuggestedPeoplePanel extends StatefulWidget {
+lib/lib/src/widgets/messenger_thread_associated_people_panel.dart|class MessengerThreadAssociatedPeoplePanel extends StatelessWidget {
+lib/lib/src/widgets/start_new_chat/messenger_start_new_chat_user_row.dart|class MessengerStartNewChatUserRow extends StatelessWidget {
+lib/lib/src/widgets/start_new_chat/start_new_chat_live_data.dart|bool messengerStartNewChatIsDirectOpenBusy(
+lib/lib/src/widgets/start_new_chat/start_new_chat_live_data.dart|class MessengerStartNewChatSheetLiveData {
+lib/lib/src/widgets/start_new_chat/start_new_chat_presenters.dart|Future<void> presentDefaultStartNewChatBottomSheet({
+lib/lib/src/widgets/start_new_chat/start_new_chat_presenters.dart|Future<void> presentMessengerStartNewChat({

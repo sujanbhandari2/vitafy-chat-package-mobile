@@ -14,6 +14,8 @@ import 'messenger_default_inline_loading.dart';
 import 'messenger_conversation_list_item.dart';
 import 'messenger_list_search_field.dart';
 import 'messenger_start_new_chat_picker.dart';
+import 'conversation_list/open_busy_helpers.dart';
+import 'conversation_list/peer_list_entry.dart';
 
 export 'messenger_conversation_list_item.dart'
     show
@@ -24,22 +26,6 @@ export 'messenger_conversation_list_item.dart'
         conversationListItemDisplayName,
         conversationListItemInitials,
         conversationListItemSubtitle;
-
-/// Avoid treating every row as "opening" when both ids are empty (`'' == ''`).
-bool _isDirectOpenBusyForUser(String openingDirectUserId, String userId) {
-  final open = openingDirectUserId.trim();
-  return open.isNotEmpty && open == userId.trim();
-}
-
-/// Avoid treating every row as "opening" when both ids are empty (`'' == ''`).
-bool _isConversationOpenBusy(
-  String openingConversationId,
-  String? conversationId,
-) {
-  final open = openingConversationId.trim();
-  final id = conversationId?.trim() ?? '';
-  return open.isNotEmpty && id.isNotEmpty && open == id;
-}
 
 class MessengerConversationList extends StatefulWidget {
   const MessengerConversationList({
@@ -264,30 +250,6 @@ class MessengerConversationList extends StatefulWidget {
       MessengerConversationListState();
 }
 
-class _PeerListEntry {
-  const _PeerListEntry({
-    required this.user,
-    required this.messagePreview,
-    required this.hasUnread,
-    required this.isInSelectedConversation,
-    this.isConversationRow = false,
-    this.useGroupAvatar = false,
-    this.groupAvatarUsers = const [],
-    this.conversationId,
-  });
-
-  final MessengerUser user;
-  final String messagePreview;
-  final bool hasUnread;
-  final bool isInSelectedConversation;
-  final bool isConversationRow;
-  final bool useGroupAvatar;
-  final List<MessengerUser> groupAvatarUsers;
-
-  /// When known (peer came from a conversation row), open via [MessengerConversationList.onSelectConversation].
-  final String? conversationId;
-}
-
 class MessengerConversationListState extends State<MessengerConversationList> {
   late final TextEditingController _searchController;
   late final bool _ownsSearchController;
@@ -394,7 +356,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
     return null;
   }
 
-  bool _peerEntryShowsOnlinePresence(_PeerListEntry entry) {
+  bool _peerEntryShowsOnlinePresence(PeerListEntry entry) {
     if (!entry.isConversationRow) {
       return true;
     }
@@ -471,7 +433,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
     return ordered;
   }
 
-  List<_PeerListEntry> _orderedPeerEntries() {
+  List<PeerListEntry> _orderedPeerEntries() {
     if (!_hasPeerUsers) {
       if (_shouldShowAvailablePeopleSection) {
         if (widget.conversations.isEmpty) {
@@ -484,7 +446,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
 
     final orderedConversations = _conversationsByActivity();
     final selected = _conversationForId(widget.selectedConversationId);
-    final entries = <_PeerListEntry>[];
+    final entries = <PeerListEntry>[];
     final seen = <String>{};
     void addPeers(MessengerConversation c, Iterable<MessengerUser> peers) {
       final preview = _previewForConversation(c);
@@ -494,7 +456,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
           continue;
         }
         entries.add(
-          _PeerListEntry(
+          PeerListEntry(
             user: u,
             messagePreview: preview,
             hasUnread: c.unreadCount > 0,
@@ -510,7 +472,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
       final preview = _previewForConversation(c);
       if (_shouldRenderAsConversationRow(c)) {
         entries.add(
-          _PeerListEntry(
+          PeerListEntry(
             user: _conversationRowUser(c),
             messagePreview: preview,
             hasUnread: c.unreadCount > 0,
@@ -529,12 +491,12 @@ class MessengerConversationListState extends State<MessengerConversationList> {
   }
 
   /// Unified inbox: one row per conversation when list payloads omit peers.
-  List<_PeerListEntry> _conversationOnlyPeerEntries() {
+  List<PeerListEntry> _conversationOnlyPeerEntries() {
     final orderedConversations = _conversationsByActivity();
     final selected = _conversationForId(widget.selectedConversationId);
     return orderedConversations
         .map(
-          (conversation) => _PeerListEntry(
+          (conversation) => PeerListEntry(
             user: _conversationRowUser(conversation),
             messagePreview: _previewForConversation(conversation),
             hasUnread: conversation.unreadCount > 0,
@@ -573,7 +535,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
     );
   }
 
-  List<_PeerListEntry> _legacyUserEntries() {
+  List<PeerListEntry> _legacyUserEntries() {
     final users = [...widget.users];
     final selected = _conversationForId(widget.selectedConversationId);
     final orderedConversations = _conversationsByActivity();
@@ -609,7 +571,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
 
     return users
         .map(
-          (user) => _PeerListEntry(
+          (user) => PeerListEntry(
             user: user,
             messagePreview: _legacyPreviewForUser(user),
             hasUnread: _legacyHasUnreadForUser(user),
@@ -687,7 +649,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
     return false;
   }
 
-  List<_PeerListEntry> _filterPeerEntries(List<_PeerListEntry> entries) {
+  List<PeerListEntry> _filterPeerEntries(List<PeerListEntry> entries) {
     if (_query.isEmpty) {
       return entries;
     }
@@ -704,7 +666,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
   }
 
   List<MessengerUser> _orderedAvailablePeople(
-    List<_PeerListEntry> conversationEntries,
+    List<PeerListEntry> conversationEntries,
   ) {
     final visibleUsers = conversationEntries
         .where((entry) => !entry.isConversationRow)
@@ -739,7 +701,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
       widget.openingConversationId.trim().isNotEmpty ||
       widget.openingDirectUserId.trim().isNotEmpty;
 
-  Future<void> _onPeerListEntryTap(_PeerListEntry entry) async {
+  Future<void> _onPeerListEntryTap(PeerListEntry entry) async {
     // Ignore rapid re-taps while a conversation or direct open is in flight.
     if (_isOpenInFlight) {
       return;
@@ -752,15 +714,15 @@ class MessengerConversationListState extends State<MessengerConversationList> {
     await widget.onOpenDirectChat(entry.user);
   }
 
-  Widget _buildMainUserListItem(BuildContext context, _PeerListEntry entry) {
+  Widget _buildMainUserListItem(BuildContext context, PeerListEntry entry) {
     final showOnlinePresence = _peerEntryShowsOnlinePresence(entry);
     final messagePreview =
         entry.messagePreview.isEmpty ? null : entry.messagePreview;
-    final isOpening = _isDirectOpenBusyForUser(
+    final isOpening = isDirectOpenBusyForUser(
           widget.openingDirectUserId,
           entry.user.id,
         ) ||
-        _isConversationOpenBusy(
+        isConversationOpenBusy(
           widget.openingConversationId,
           entry.conversationId,
         );
@@ -804,7 +766,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
 
   Widget _buildAvailablePersonItem(BuildContext context, MessengerUser user) {
     final isOpening =
-        _isDirectOpenBusyForUser(widget.openingDirectUserId, user.id);
+        isDirectOpenBusyForUser(widget.openingDirectUserId, user.id);
     final data = MessengerAvailablePersonData(
       user: user,
       isOpening: isOpening,
@@ -879,7 +841,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
 
   Widget _buildTwoSectionPeerScrollBody(
     BuildContext context,
-    List<_PeerListEntry> filteredEntries,
+    List<PeerListEntry> filteredEntries,
   ) {
     final filteredAvailable =
         _filterAvailablePeople(_orderedAvailablePeople(filteredEntries));
@@ -1133,7 +1095,7 @@ class MessengerConversationListState extends State<MessengerConversationList> {
 
   Widget _buildPeerScrollBody(
     BuildContext context,
-    List<_PeerListEntry> filteredEntries,
+    List<PeerListEntry> filteredEntries,
   ) {
     if (_shouldShowAvailablePeopleSection) {
       return _buildTwoSectionPeerScrollBody(context, filteredEntries);
