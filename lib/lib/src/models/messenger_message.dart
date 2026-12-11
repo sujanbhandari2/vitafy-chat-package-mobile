@@ -113,6 +113,7 @@ class MessengerChatMessage {
     this.uploadProgress,
     this.senderAvatarUrl,
     this.quotedReply,
+    this.transcribedMessage,
   });
 
   final String id;
@@ -133,4 +134,10 @@ class MessengerChatMessage {
   final double? uploadProgress;
   final String? senderAvatarUrl;
   final MessengerQuotedMessage? quotedReply;
+
+  /// Server-provided voice transcription when present on the wire.
+  ///
+  /// Used with [MessengerChatShell.enableVoiceTranscription] to show text
+  /// under the voice player without a host fetch callback.
+  final String? transcribedMessage;
 }

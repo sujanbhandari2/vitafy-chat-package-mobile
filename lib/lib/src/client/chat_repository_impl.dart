@@ -344,6 +344,20 @@ class BackendChatRepositoryImpl implements ChatRepository {
   }
 
   @override
+  Future<ChatMessage> transcribeMessage(
+    ChatAuth auth, {
+    required String conversationId,
+    required String messageId,
+  }) async {
+    final payload = await _chatApi.transcribeMessage(
+      auth,
+      conversationId: conversationId,
+      messageId: messageId,
+    );
+    return ChatMessage.fromJson(payload);
+  }
+
+  @override
   Future<ChatMessage> editMessage({
     required String conversationId,
     required String messageId,

@@ -6,6 +6,7 @@ export 'src/models/messenger_inbox_people.dart';
 export 'src/models/messenger_start_new_chat.dart';
 export 'src/models/messenger_message.dart';
 export 'src/models/messenger_message_attachment.dart';
+export 'src/models/messenger_voice_transcription.dart';
 export 'src/utils/messenger_composer_attachments.dart';
 export 'src/utils/messenger_media_url.dart';
 export 'src/utils/messenger_conversation_preview.dart';

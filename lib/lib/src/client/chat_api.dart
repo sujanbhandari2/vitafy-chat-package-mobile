@@ -396,6 +396,27 @@ class ChatApi {
     });
   }
 
+  /// `POST …/conversations/{conversationId}/messages/{messageId}/transcribe`
+  ///
+  /// Empty body. Auth: chat-user Bearer + API key. Response data typically
+  /// includes `transcribedMessage` (see [ChatMessage.transcribedMessage]).
+  Future<Map<String, dynamic>> transcribeMessage(
+    ChatAuth auth, {
+    required String conversationId,
+    required String messageId,
+  }) {
+    return _guard(() async {
+      final response = await _dio.post(
+        _chatUri(
+          'conversations/$conversationId/messages/$messageId/transcribe',
+        ),
+        options: _authOptionsChatUser(auth),
+        data: const <String, dynamic>{},
+      );
+      return _asMap(_unwrapData(response.data));
+    });
+  }
+
   Future<void> deleteConversation(
     ChatAuth auth, {
     required String conversationId,

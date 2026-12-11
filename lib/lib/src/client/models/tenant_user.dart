@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'app_role.dart';
+import 'internal/json_helpers.dart';
 
 class TenantUser {
   const TenantUser({
@@ -62,18 +63,18 @@ class TenantUser {
   }
 
   factory TenantUser.fromJson(Map<String, dynamic> json) {
-    final rawExternalRole = _firstNonEmptyString(
+    final rawExternalRole = chatFirstNonEmpty(
       json,
       const ['externalUserRole', 'external_user_role'],
     );
-    final fallbackRole = _firstNonEmptyString(json, const ['role']);
+    final fallbackRole = chatFirstNonEmpty(json, const ['role']);
     final effectiveRawRole = rawExternalRole ??
         (fallbackRole != null &&
                 !parseRoleIgnoresMembershipLabel(fallbackRole)
             ? fallbackRole
             : null);
     // Vitafy API returns `id` (ChatUser primary key). Accept aliases for robustness.
-    var idStr = _firstNonEmptyString(
+    var idStr = chatFirstNonEmpty(
           json,
           const ['id', 'chatUserId', 'chat_user_id'],
         ) ??
@@ -83,7 +84,7 @@ class TenantUser {
     if (idStr.isEmpty && accessToken != null && accessToken.isNotEmpty) {
       idStr = _readChatUserIdFromJwt(accessToken) ?? '';
     }
-    final provider = _firstNonEmptyString(json, const [
+    final provider = chatFirstNonEmpty(json, const [
       'externalUserId',
       'external_user_id',
       'providerUserId',
@@ -91,7 +92,7 @@ class TenantUser {
     ]);
     return TenantUser(
       id: idStr,
-      tenantId: _firstNonEmptyString(
+      tenantId: chatFirstNonEmpty(
             json,
             const [
               'tenantId',
@@ -101,8 +102,8 @@ class TenantUser {
             ],
           ) ??
           '',
-      name: _firstNonEmptyString(json, const ['name', 'username']) ?? '',
-      email: _firstNonEmptyString(json, const ['email']) ?? '',
+      name: chatFirstNonEmpty(json, const ['name', 'username']) ?? '',
+      email: chatFirstNonEmpty(json, const ['email']) ?? '',
       role: effectiveRawRole == null
           ? AppRole.client
           : parseRole(effectiveRawRole),
@@ -110,14 +111,14 @@ class TenantUser {
       isOnline:
           json['isOnline'] as bool? ?? json['is_online'] as bool? ?? false,
       createdAt: DateTime.tryParse(
-            _firstNonEmptyString(
+            chatFirstNonEmpty(
                   json,
                   const ['createdAt', 'created_at'],
                 ) ??
                 '',
           ) ??
           DateTime.now(),
-      avatarUrl: _firstNonEmptyString(
+      avatarUrl: chatFirstNonEmpty(
         json,
         const [
           'profilePreviewLink',
@@ -129,7 +130,7 @@ class TenantUser {
           'profile_picture',
         ],
       ),
-      status: _firstNonEmptyString(json, const ['status']),
+      status: chatFirstNonEmpty(json, const ['status']),
       accessToken: json['accessToken']?.toString(),
       tokenType: json['tokenType']?.toString(),
       providerUserId: provider,
@@ -186,18 +187,4 @@ String _stripBearerPrefix(String raw) {
     return trimmed.substring(prefix.length).trim();
   }
   return trimmed;
-}
-
-String? _firstNonEmptyString(Map<String, dynamic> json, List<String> keys) {
-  for (final key in keys) {
-    final raw = json[key];
-    if (raw == null) {
-      continue;
-    }
-    final s = raw.toString().trim();
-    if (s.isNotEmpty) {
-      return s;
-    }
-  }
-  return null;
 }

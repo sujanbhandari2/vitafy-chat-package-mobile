@@ -1,0 +1,466 @@
+Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.73 (1.4.0 available)
+  app_settings 5.2.0 (9.1.0 available)
+  audioplayers 6.6.0 (6.8.1 available)
+  audioplayers_android 5.2.1 (5.3.0 available)
+  audioplayers_darwin 6.4.0 (6.5.0 available)
+  audioplayers_linux 4.2.1 (4.3.0 available)
+  audioplayers_platform_interface 7.1.1 (7.2.0 available)
+  audioplayers_web 5.2.0 (5.3.0 available)
+  audioplayers_windows 4.3.0 (4.4.1 available)
+  clock 1.1.2 (1.1.3 available)
+  code_assets 1.0.0 (2.2.0 available)
+  cross_file 0.3.5+2 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  dio 5.9.2 (5.11.1 available)
+  dio_web_adapter 2.1.2 (2.2.2 available)
+  extension 0.6.0 (1.0.0 available)
+  file_selector_android 0.5.2+6 (0.5.2+11 available)
+  file_selector_ios 0.5.3+5 (0.5.3+7 available)
+  file_selector_linux 0.9.4 (0.9.4+1 available)
+  file_selector_macos 0.9.5 (0.9.5+2 available)
+  file_selector_windows 0.9.3+5 (0.9.3+6 available)
+  firebase_core 4.11.0 (5.2.0 available)
+  firebase_core_platform_interface 7.1.0 (8.2.0 available)
+  firebase_core_web 3.9.0 (4.2.0 available)
+  firebase_messaging 16.4.0 (17.1.0 available)
+  firebase_messaging_platform_interface 4.9.0 (4.12.0 available)
+  firebase_messaging_web 4.2.1 (4.4.0 available)
+  flutter_cache_manager 3.4.1 (3.6.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_plugin_android_lifecycle 2.0.34 (2.0.35 available)
+  gal 2.3.2 (3.0.1 available)
+  glob 2.1.3 (2.2.0 available)
+  hooks 1.0.2 (2.2.0 available)
+  image_picker 1.2.1 (1.2.4 available)
+  image_picker_android 0.8.13+16 (0.8.13+25 available)
+  image_picker_ios 0.8.13+6 (0.8.13+16 available)
+  image_picker_platform_interface 2.11.1 (2.11.2 available)
+  intl 0.20.2 (0.20.3 available)
+  jni 1.0.0 (1.2.1 available)
+  jni_flutter 1.0.1 (1.1.0 available)
+  lints 5.1.1 (6.1.0 available)
+  matcher 0.12.19 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.17.0 (1.19.0 available)
+  mime 1.0.6 (2.1.0 available)
+  native_toolchain_c 0.17.6 (0.19.6 available)
+  objective_c 9.3.0 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  path_provider 2.1.5 (2.1.6 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  path_provider_platform_interface 2.1.2 (2.1.3 available)
+  pdfx 2.9.2 (2.11.1 available)
+  platform 3.1.6 (3.2.0 available)
+  pub_semver 2.2.0 (2.2.1 available)
+  record 6.2.0 (7.2.0 available)
+  record_android 1.5.1 (2.3.0 available)
+  record_ios 1.2.0 (2.1.1 available)
+  record_linux 1.3.0 (2.2.0 available)
+  record_macos 1.2.1 (2.1.1 available)
+  record_platform_interface 1.5.0 (2.2.0 available)
+  record_web 1.3.0 (2.2.0 available)
+  record_windows 1.0.7 (2.4.0 available)
+  socket_io_client 3.1.4 (3.1.6 available)
+  sqflite 2.4.2+1 (2.4.6 available)
+  sqflite_android 2.4.2+3 (2.4.6 available)
+  sqflite_common 2.5.8 (2.5.17 available)
+  sqflite_darwin 2.4.2 (2.4.6 available)
+  sqflite_platform_interface 2.4.0 (2.4.4 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0 (3.6.1+2 available)
+  test_api 0.7.10 (0.7.16 available)
+  uuid 4.5.3 (4.6.0 available)
+  vector_math 2.2.0 (2.4.4 available)
+  vm_service 15.0.2 (15.4.0 available)
+  web 1.1.1 (1.1.2 available)
+  yaml 3.1.3 (3.1.4 available)
+Got dependencies!
+76 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Resolving dependencies in `./example`...
+Downloading packages...
+Got dependencies in `./example`.
+00:00 +0: loading /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart
+00:00 +0: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: messengerAssociatedPeopleForThread excludes peers in the open conversation
+00:00 +1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +2: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +3: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +4: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +5: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +6: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +7: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +8: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +9: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +10: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +11: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +12: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +13: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +14: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +15: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +16: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +17: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +18: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +19: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +20: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +21: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +22: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +23: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +24: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_associated_people_test.dart: MessengerThreadAssociatedPeoplePanel renders associated people below header in thread
+00:00 +25: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +26: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +27: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +28: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +29: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +30: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +31: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +32: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +33: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +34: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +35: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +36: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +37: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +38: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +39: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +40: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +41: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +42: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +43: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +44: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +45: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +46: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +47: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +48: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +49: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows remote typing strip
+00:00 +50: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/inbox/message_delivery_merge_test.dart: mergeMessageDeliveryReadSnapshot keeps delivered receipts when sparse socket echo omits them
+00:00 +51: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread uses custom loading builder
+00:00 +52: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread uses custom loading builder
+00:00 +53: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread uses custom loading builder
+00:00 +54: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread uses custom loading builder
+00:00 +55: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread uses custom loading builder
+00:00 +56: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread uses custom loading builder
+00:00 +57: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread replaceMessageList hides messages while loading
+00:00 +58: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows peer role chip in header
+00:00 +59: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows peer role chip in header
+00:00 +60: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows peer role chip in header
+00:00 +61: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/inbox/delivery_status_test.dart: messengerDeliveryStatusFor case-insensitive READ maps to seen
+00:00 +62: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +63: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +64: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +65: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +66: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +67: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +68: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +69: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +70: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +71: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +72: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +73: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_typing_test.dart: MessengerChatThread shows delivery status in group conversations
+00:00 +74: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: API-key-only headers omit Bearer
+00:00 +75: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: Bearer and socket token when accessToken set
+00:00 +76: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: strips Bearer prefix from socket auth token only
+00:00 +77: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: API-key-only socket connect validation passes
+00:00 +78: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: socket connect rejects userId without JWT
+00:00 +79: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: socket connect rejects JWT without userId
+00:00 +80: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: socket connect rejects mismatched JWT chatUserId
+00:00 +81: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: socket action rejects API-key-only session
+00:00 +82: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatAuth: socket handshake headers omit auth when no JWT
+00:00 +83: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models TenantUser.fromJson reads accessToken from POST /users payload
+00:00 +84: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models TenantUser.displayName falls back to provider_user_id then id
+00:00 +85: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatMessage parses attachments and reply snapshots
+00:00 +86: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatMessage parses editedAt aliases
+00:00 +87: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models DeliveredReceipt and ReadReceipt parse snake_case keys
+00:00 +88: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models RemovedReactionEvent fromJson
+00:00 +89: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatTypingEvent.fromJson accepts snake_case keys
+00:00 +90: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ChatTypingEvent.fromJson accepts chatUserId
+00:00 +91: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models MarkConversationReadResult fromJson
+00:00 +92: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models DeletedMessageEvent parses userId
+00:00 +93: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models MessageEditedEvent fromJson
+00:00 +94: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ConversationCreatedEvent fromJson
+00:00 +95: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ConversationMessageEvent fromJson
+00:00 +96: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models UnreadCountUpdatedEvent fromJson
+00:00 +97: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models UserBadgeUpdatedEvent fromJson
+00:00 +98: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ConversationParticipant maps chatUserId when nested chatUser omits id
+00:00 +99: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Chat client models ConversationParticipantUser reads chat_user_id alias
+00:00 +100: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/untitled_test.dart: Socket auth guardrails SocketClient.connect rejects partial auth before network
+00:01 +101: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +102: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +103: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +104: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +105: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +106: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +107: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +108: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +109: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +110: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +111: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +112: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: MessengerChatShell shows empty conversations placeholder
+00:01 +113: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +114: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +115: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +116: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +117: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +118: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +119: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +120: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +121: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +122: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +123: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +124: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +125: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +126: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +127: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +128: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +129: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_avatar_decode_test.dart: MessengerAvatar shows initials while network image loads
+00:01 +130: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread opens only after explicit user tap
+00:01 +131: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +132: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +133: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +134: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +135: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +136: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +137: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +138: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +139: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct picker delegates and updates host state
+00:01 +140: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile create-group from picker opens created conversation
+00:02 +141: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile create-group from picker opens created conversation
+00:02 +142: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile create-group from picker opens created conversation
+00:02 +143: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile create-group from picker opens created conversation
+00:02 +144: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +145: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +146: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +147: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +148: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +149: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +150: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +151: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +152: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_indicators_test.dart: group conversation tile does not show online presence
+00:02 +153: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +154: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +155: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +156: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +157: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +158: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +159: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+00:02 +160: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: no matching candidates
+  Actual: _IconWidgetFinder:<Found 1 widget with icon "IconData(U+0F570)": [
+            Icon(IconData(U+0F570), size: 20.0, dependencies: [Directionality, IconTheme]),
+          ]>
+   Which: means one was found but none were expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///Users/sujan/Desktop/chat%20feature/chat%20feature/chat_app_package/test/messenger_chat_shell_test.dart:392:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1682:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///Users/sujan/Desktop/chat%20feature/chat%20feature/chat_app_package/test/messenger_chat_shell_test.dart line 392
+The test description was:
+  mobile open-direct does not open thread when selection stays stale
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +160 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +160 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile open-direct does not open thread when selection stays stale [E]
+  Test failed. See exception logs above.
+  The test description was: mobile open-direct does not open thread when selection stays stale
+  
+00:02 +161 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +162 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +163 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +164 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +165 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +166 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +167 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +168 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +169 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +170 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +171 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +172 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +173 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +174 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +175 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_thread_scroll_test.dart: scheduleJumpToBottom reaches max extent after loading→messages transition
+00:02 +176 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +177 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +178 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +179 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +180 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +181 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +182 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +183 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +184 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +185 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +186 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +187 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +188 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:02 +189 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:03 +190 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_thread_view_overrides_test.dart: MessengerChatThread threadViewOverrides defaults unchanged when overrides are null
+00:03 +191 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +192 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +193 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +194 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +195 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +196 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +197 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: renders default title and helper text
+00:03 +198 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +199 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +200 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +201 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +202 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +203 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +204 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +205 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +206 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController resumed after offline reconnects socket
+00:03 +207 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +208 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +209 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +210 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +211 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +212 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +213 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +214 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +215 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +216 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +217 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +218 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +219 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +220 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread route pops when conversation is deleted
+00:03 +221 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController zero reconnect retry delay does not schedule another attempt
+00:03 +222 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController zero reconnect retry delay does not schedule another attempt
+00:03 +223 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/presence/presence_controller_test.dart: PresenceController zero reconnect retry delay does not schedule another attempt
+00:03 +224 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread pops after delete without host removing conversation
+00:03 +225 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: mobile thread pops after delete without host removing conversation
+00:03 +226 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: onPullToRefresh is invoked on overscroll
+00:03 +227 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: startNewChatController opens picker while shell is mounted
+00:03 +228 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: startNewChatController opens picker while shell is mounted
+00:03 +229 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: startNewChatController opens picker while shell is mounted
+00:03 +230 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_chat_shell_test.dart: startNewChatController opens picker while shell is mounted
+00:03 +231 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: search field filters users by name and role
+00:03 +232 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: search field filters users by name and role
+00:03 +233 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: search field filters users by name and role
+00:03 +234 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: search field filters users by name and role
+00:03 +235 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: search field filters users by name and role
+00:03 +236 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +237 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +238 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +239 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +240 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +241 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +242 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +243 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +244 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section flag false keeps single-section list
+00:03 +245 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_suggested_people_panel_test.dart: group mode create callback uses selection order and bypasses direct open
+00:03 +246 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:03 +247 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +248 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +249 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +250 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +251 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +252 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +253 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +254 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +255 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +256 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +257 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +258 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +259 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +260 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +261 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +262 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +263 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +264 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +265 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +266 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +267 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +268 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +269 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +270 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +271 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +272 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +273 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +274 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_preview_test.dart: tapping file tile opens preview dialog
+00:04 +275 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section tap available person invokes onOpenDirectChat
+00:04 +276 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_inbox_available_people_test.dart: MessengerConversationList available people section tap available person invokes onOpenDirectChat
+00:04 +277 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +278 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +279 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +280 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +281 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +282 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +283 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +284 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +285 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +286 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +287 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +288 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +289 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +290 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +291 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +292 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +293 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +294 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +295 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +296 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +297 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +298 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +299 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +300 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +301 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +302 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +303 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +304 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: peer list orders by latest activity, not selected conversation
+00:04 +305 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:04 +306 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:04 +307 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:04 +308 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:04 +309 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:04 +310 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:04 +311 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: renders tombstone for deleted message
+00:05 +312 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: conversation search with no matches shows not-found message
+00:05 +313 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: shows delete action only when canDelete is true
+00:05 +314 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: shows delete action only when canDelete is true
+00:05 +315 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: shows delete action only when canDelete is true
+00:05 +316 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: shows delete action only when canDelete is true
+00:05 +317 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: custom style params are applied to default user card
+00:05 +318 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press sheet shows reactions on top and delete below
+00:05 +319 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press sheet shows reactions on top and delete below
+00:05 +320 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press sheet shows reactions on top and delete below
+00:05 +321 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press sheet shows reactions on top and delete below
+00:05 +322 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: MessengerConversationListItem renders title and subtitle
+00:05 +323 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press unfocuses active text input to avoid keyboard pop
+00:05 +324 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press unfocuses active text input to avoid keyboard pop
+00:05 +325 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press unfocuses active text input to avoid keyboard pop
+00:05 +326 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: long-press unfocuses active text input to avoid keyboard pop
+00:05 +327 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: pull to refresh invokes onRefresh
+00:05 +328 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: delete dialog shows loader while delete is in progress
+00:05 +329 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: delete dialog shows loader while delete is in progress
+00:05 +330 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: list keeps bottom clearance when start-chat FAB is visible
+00:05 +331 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: list keeps bottom clearance when start-chat FAB is visible
+00:05 +332 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_message_bubble_delete_test.dart: delete confirmation dialog applies packageDialogTheme
+00:05 +333 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat bottom sheet supports group creation
+00:05 +334 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat bottom sheet supports group creation
+00:05 +335 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat bottom sheet supports group creation
+00:05 +336 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat bottom sheet supports group creation
+00:05 +337 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat bottom sheet supports group creation
+00:05 +338 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat sheet remains visible with keyboard open
+00:05 +339 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat group creation allows one selected peer
+00:05 +340 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: group mode scrolls selected-users section with list
+00:05 +341 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: group mode empty search keeps bottom sheet content tall
+00:05 +342 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: group rows are interleaved by latest activity
+00:06 +343 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: required group name blocks create until provided
+00:06 +344 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat sheet updates when directory loads while sheet is open
+00:06 +345 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat sheet debounced search invokes host callback
+00:06 +346 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: start-new-chat group selection survives directory user list replacement
+00:06 +347 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: custom startNewChatPresenter is used instead of bottom sheet
+00:06 +348 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: inlineCheckmark keeps selected users visible in group mode
+00:06 +349 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: presentStartNewChat opens picker without FAB
+00:06 +350 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: ignores conversation taps while openingConversationId is set
+00:06 +351 -1: /Users/sujan/Desktop/chat feature/chat feature/chat_app_package/test/messenger_conversation_list_test.dart: ignores rapid second conversation tap while first is in flight
+00:06 +352 -1: Some tests failed.

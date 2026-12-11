@@ -387,6 +387,24 @@ class FakeChatRepository implements ChatRepository {
   }
 
   @override
+  Future<ChatMessage> transcribeMessage(
+    ChatAuth auth, {
+    required String conversationId,
+    required String messageId,
+  }) async {
+    return ChatMessage.fromJson({
+      'id': messageId,
+      'conversationId': conversationId,
+      'tenantId': _tenantScope.tenantId,
+      'senderId': _user.id,
+      'type': MessageType.voice.apiValue,
+      'content': '',
+      'transcribedMessage': 'fake transcription',
+      'createdAt': DateTime.now().toIso8601String(),
+    });
+  }
+
+  @override
   Future<void> deleteConversation(
     ChatAuth auth, {
     required String conversationId,

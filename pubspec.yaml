@@ -1,6 +1,6 @@
 name: health_messenger_ui
 description: Messenger-like reusable chat UI package for Flutter.
-version: 0.1.0
+version: 0.1.2
 homepage: https://example.com
 
 environment:
